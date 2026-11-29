@@ -54,3 +54,4 @@ sys-apps/amdgpu_top
 net-im/wechat
 net-im/tencent-qq
 
+ net-misc/gallery-dl # 下载ins图片
