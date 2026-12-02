@@ -54,4 +54,7 @@ sys-apps/amdgpu_top
 net-im/wechat
 net-im/tencent-qq
 
- net-misc/gallery-dl # 下载ins图片
+net-misc/gallery-dl # 下载ins图片
+kde-apps/kdenlive # 视频剪辑软件
+sys-apps/smartmontools # 查看硬盘信息的工具
+media-video/wl-screenrec # 录屏工具
