@@ -96,3 +96,5 @@ sys-block/parted # 磁盘工具
 # 通信软件
 net-im/wechat
 net-im/tencent-qq
+
+app-misc/keyd # 键盘改建工具
