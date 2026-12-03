@@ -92,3 +92,7 @@ sys-block/zram-init # 压缩内存
 sys-kernel/gentoo-kernel-bin
 sys-fs/ddrescue # dd高级版可以断点续传
 sys-block/parted # 磁盘工具
+
+# 通信软件
+net-im/wechat
+net-im/tencent-qq
