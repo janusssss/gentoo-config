@@ -10,7 +10,7 @@ dev-vcs/git
 app-editors/neovim
 
 # niri
-gui-apps/foot
+gui-terms/foot
 gui-apps/fuzzel
 gui-apps/qt6ct
 gui-apps/swaybg
