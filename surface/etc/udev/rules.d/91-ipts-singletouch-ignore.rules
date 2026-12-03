@@ -1,0 +1,5 @@
+# The raw IPTS single-touch node (event4) is superseded by the ipts-bridge
+# virtual multitouch device. Let only the bridge node reach libinput, so niri
+# does not treat both as separate touchscreens and juggle conflicting coords.
+# Match by device name (not DEVPATH) so the rule survives node renumbering.
+SUBSYSTEM=="input", ATTRS{name}=="IPTS 045E:001F Touchscreen", ENV{LIBINPUT_IGNORE_DEVICE}="1"
