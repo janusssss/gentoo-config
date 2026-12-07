@@ -6,3 +6,9 @@ sys-libs/ncurses -gpm
 media-libs/mesa vaapi 
 net-misc/sunshine vaapi
 
+# required by kde-apps/kdenlive-26.08.3::gentoo
+# required by @pc
+# required by @janus
+# required by @selected
+# required by @world (argument)
+>=media-libs/mlt-7.42.0 jack ffmpeg frei0r

@@ -1,5 +1,6 @@
 # This file contains fish universal variable definitions.
 # VERSION: 3.0
 SETUVAR --export EDITOR:nvim
+SETUVAR --export MIYU_RESOURCES:/home/janus/\x2elocal/share/miyu/resources/
 SETUVAR __fish_initialized:4300
 SETUVAR fish_user_paths:/usr/local/tinygo/bin\x1e/home/janus/\x2elocal/bin\x1e/home/janus/\x2ecargo/bin\x1e/home/janus/go/bin

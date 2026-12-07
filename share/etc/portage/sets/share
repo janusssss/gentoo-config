@@ -89,7 +89,6 @@ sys-apps/usbutils # usb工具
 sys-block/zram-init # 压缩内存
 
 
-sys-kernel/gentoo-kernel-bin
 sys-fs/ddrescue # dd高级版可以断点续传
 sys-block/parted # 磁盘工具
 
@@ -98,3 +97,7 @@ net-im/wechat
 net-im/tencent-qq
 
 app-misc/keyd # 键盘改建工具
+games-util/lutris # 为了玩原神
+sys-auth/elogind # 登录
+
+net-libs/webkit-gtk

@@ -26,7 +26,6 @@ net-wireless/hostapd # 热点
 
 
 # 虚拟机
-app-emulation/qemu 
 app-emulation/libvirt
 app-emulation/virtui-manager
 
@@ -54,3 +53,14 @@ net-misc/gallery-dl # 下载ins图片
 kde-apps/kdenlive # 视频剪辑软件
 sys-apps/smartmontools # 查看硬盘信息的工具
 media-video/wl-screenrec # 录屏工具
+media-video/shotcut # 剪辑软件
+sci-ml/huggingface_hub # 下载md模型
+#app-misc/miyu
+
+sys-kernel/gentoo-sources
+sys-kernel/genkernel
+sys-kernel/installkernel
+
+dev-libs/tree-sitter # nvim需要
+
+app-misc/miyu # 自己的agent，删了会话起不来
