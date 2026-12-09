@@ -101,3 +101,5 @@ games-util/lutris # 为了玩原神
 sys-auth/elogind # 登录
 
 net-libs/webkit-gtk
+
+www-client/ungoogled-chromium-bin
