@@ -37,6 +37,13 @@ input {
     // Next sections include libinput settings.
     // Omitting settings disables them, or leaves them at their default values.
     // All commented-out settings here are examples, not defaults.
+    // 触控/笔钉在串流虚拟屏，防止坐标落到主屏导致焦点跳走
+    touch {
+        map-to-output "HEADLESS-1"
+    }
+    tablet {
+        map-to-output "HEADLESS-1"
+    }
     touchpad {
         // off
         tap

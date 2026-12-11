@@ -1,16 +1,38 @@
 #!/bin/sh
 # niri 会话启动：检测物理显示器(HDMI/DP)决定后端
 # 有显示器 → 正常 DRM 输出；无 → headless(虚拟输出, 供串流)
+# 黑名单显示器（EDID md5）插着也不算——拿指纹: md5sum /sys/class/drm/cardX-.../edid
+SKIP_EDIDS="
+5c5f0536a06c34f726c2a6be9ac7759f
+"
+
+connector_skip() {
+  # 参数: edid 文件路径；指纹命中黑名单返回 0
+  [ -s "$1" ] || return 1
+  edid_md5=$(md5sum "$1" | cut -d' ' -f1)
+  case "
+$SKIP_EDIDS
+" in
+  *"$edid_md5"*) return 0 ;;
+  esac
+  return 1
+}
+
 has_display_connector() {
   for s in /sys/class/drm/card*-HDMI-A-*/status /sys/class/drm/card*-DP-*/status; do
-    [ -f "$s" ] && [ "$(cat "$s")" = "connected" ] && return 0
+    [ -f "$s" ] || continue
+    [ "$(cat "$s")" = "connected" ] || continue
+    edid="${s%/status}/edid"
+    connector_skip "$edid" && continue # 黑名单显示器 → 无视
+    [ -s "$edid" ] || continue         # 幽灵口(空EDID) → 无视
+    return 0
   done
   return 1
 }
+
 if has_display_connector; then
   unset NIRI_BACKEND
   exec dbus-run-session /usr/bin/niri
 else
-  export NIRI_BACKEND=headless
-  exec dbus-run-session /usr/local/bin/niri
+  exec dbus-run-session ~/.local/bin/niri-headless
 fi

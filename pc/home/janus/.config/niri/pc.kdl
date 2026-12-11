@@ -1,2 +1,3 @@
 spawn-at-startup "sunshine"
 spawn-sh-at-startup "sleep 5 && honi serve"
+spawn-sh-at-startup "podman start new-api"
