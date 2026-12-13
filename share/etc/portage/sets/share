@@ -97,7 +97,6 @@ net-im/wechat
 net-im/tencent-qq
 
 app-misc/keyd # 键盘改建工具
-games-util/lutris # 为了玩原神
 sys-auth/elogind # 登录
 
 net-libs/webkit-gtk
