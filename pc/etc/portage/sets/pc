@@ -64,3 +64,4 @@ sys-kernel/installkernel
 dev-libs/tree-sitter # nvim需要
 
 app-misc/miyu # 自己的agent，删了会话起不来
+sys-fs/xfsprogs # xfs文件系统管理工具
