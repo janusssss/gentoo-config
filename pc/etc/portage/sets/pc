@@ -65,3 +65,8 @@ dev-libs/tree-sitter # nvim需要
 
 app-misc/miyu # 自己的agent，删了会话起不来
 sys-fs/xfsprogs # xfs文件系统管理工具
+
+app-emulation/virt-viewer # 虚拟机 
+app-office/libreoffice # 办公软件
+
+app-office/sc-im # 终端excel

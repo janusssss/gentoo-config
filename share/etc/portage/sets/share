@@ -102,3 +102,5 @@ sys-auth/elogind # 登录
 net-libs/webkit-gtk
 
 www-client/ungoogled-chromium-bin
+
+net-p2p/syncthing # 多设备同步工具

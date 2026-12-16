@@ -20,11 +20,19 @@ input {
     // Omitting settings disables them, or leaves them at their default values.
     // All commented-out settings here are examples, not defaults.
     // 触控/笔钉在串流虚拟屏，防止坐标落到主屏导致焦点跳走
+    // 物理触摸屏：落物理屏
     touch {
-        map-to-focused-output
+        map-to-output "HDMI-A-1"
     }
-    tablet {
-        map-to-focused-output
+
+    // Sunshine 串流注入的触摸屏：钉在虚拟屏
+    touch "libvirtualhid Touchscreen" {
+        map-to-output "HEADLESS-1"
+    }
+
+    // Sunshine 串流注入的笔：钉在虚拟屏
+    tablet "libvirtualhid Pen Tablet" {
+        map-to-output "HEADLESS-1"
     }
     touchpad {
         // off
