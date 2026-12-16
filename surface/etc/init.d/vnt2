@@ -2,7 +2,7 @@
 name="vnt2"
 description="vnt2 P2P VPN daemon (vnt2_cli)"
 supervisor=supervise-daemon
-command="/usr/local/bin/vnt2_cli"
+command="~/.local/bin/vnt2_cli"
 command_args="-s quic://69.8.136.33:29872 -n 27149 --ip 10.26.0.4/24"
 respawn_delay=3
 respawn_max=10
