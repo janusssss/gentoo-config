@@ -104,3 +104,4 @@ net-libs/webkit-gtk
 www-client/ungoogled-chromium-bin
 
 net-p2p/syncthing # 多设备同步工具
+app-admin/keepassxc # 同步密码使用

@@ -1,0 +1,10 @@
+
+[Default Applications]
+x-scheme-handler/clash=clash-verge.desktop;
+x-scheme-handler/clash-verge=clash-verge.desktop;
+x-scheme-handler/discord-460807638964371468=discord-460807638964371468.desktop
+text/html=ungoogled-chromium.desktop
+x-scheme-handler/http=ungoogled-chromium.desktop
+x-scheme-handler/https=ungoogled-chromium.desktop
+x-scheme-handler/about=ungoogled-chromium.desktop
+x-scheme-handler/unknown=ungoogled-chromium.desktop

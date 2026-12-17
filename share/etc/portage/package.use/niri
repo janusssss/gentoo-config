@@ -28,4 +28,7 @@ sys-libs/zlib minizip
 # required by @world (argument)
 >=media-libs/mlt-7.42.0 jack ffmpeg frei0r
 
+# 同步密码
+app-admin/keepassxc browser
+
 
