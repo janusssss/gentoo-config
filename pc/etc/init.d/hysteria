@@ -1,0 +1,21 @@
+#!/sbin/openrc-run
+name="hysteria "
+description="vpn serve"
+supervisor=supervise-daemon
+command="/home/janus/.local/bin/hysteria"
+command_args="server -c /home/janus/.config/hysteria/server.yaml"
+respawn_delay=3
+respawn_max=10
+respawn_period=60
+pidfile="/run/hysteria.pid"
+output_log="/var/log/hysteria.log"
+error_log="/var/log/hysteria.log"
+
+depend() {
+	need net
+	after firewall
+}
+
+start_pre() {
+	checkpath -d -m 0755 /var/log
+}
