@@ -10,3 +10,7 @@ sys-auth/ipts-bridge # 修复electorn应用触摸失灵问题
 
 # app-office/wps-office 
 app-text/xournalpp # 画图软件
+sys-boot/rpi-imager-bin # 树莓派
+x11-apps/xhost
+
+sys-block/partclone # 备份tf卡

@@ -32,3 +32,5 @@ sys-libs/zlib minizip
 app-admin/keepassxc browser
 
 
+app-emulation/qemu spice usbredir  # spice虚拟共享剪切板
+sys-block/partclone fat # 备份树莓派

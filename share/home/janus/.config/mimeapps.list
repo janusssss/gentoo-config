@@ -8,3 +8,4 @@ x-scheme-handler/http=ungoogled-chromium.desktop
 x-scheme-handler/https=ungoogled-chromium.desktop
 x-scheme-handler/about=ungoogled-chromium.desktop
 x-scheme-handler/unknown=ungoogled-chromium.desktop
+x-scheme-handler/rpi-imager=com.raspberrypi.rpi-imager-uri-handler.desktop
