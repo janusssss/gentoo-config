@@ -34,3 +34,4 @@ app-admin/keepassxc browser
 
 app-emulation/qemu spice usbredir  # spice虚拟共享剪切板
 sys-block/partclone fat # 备份树莓派
+dev-lang/rust-bin rust-src # nvim rust需要

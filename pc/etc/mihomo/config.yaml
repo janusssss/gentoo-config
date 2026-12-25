@@ -46,6 +46,9 @@ proxies:
 rules:
   - DST-PORT,29953,bytevirt
   - IP-CIDR,10.57.220.38/24,deepin
+  - IP-CIDR,10.42.52.220/24,deepin
+  - IP-CIDR,10.41.90.87/24,deepin
+  - IP-CIDR,10.24.2.176/24,deepin
   - GEOIP,lan,DIRECT
   - IP-CIDR,69.8.136.33/24,DIRECT
   - IP-CIDR,192.168.122.16/24,DIRECT

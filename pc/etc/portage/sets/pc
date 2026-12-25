@@ -72,3 +72,5 @@ app-office/libreoffice # 办公软件
 app-office/sc-im # 终端excel
 app-text/tesseract # 图片转文字
 media-gfx/librecad # 看cad的图
+dev-embedded/picotool # skr pico工具
+media-gfx/imv  # 看看图片
