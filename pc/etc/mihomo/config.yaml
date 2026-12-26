@@ -35,9 +35,9 @@ proxies:
     port: 443
     password: "27149"
     skip-cert-verify: true
-  - name: deepin 
+  - name: debian
     type: hysteria2
-    server: "192.168.122.16"
+    server: "192.168.122.20"
     port: 8443
     password: "27149"
     skip-cert-verify: true
@@ -45,13 +45,13 @@ proxies:
 
 rules:
   - DST-PORT,29953,bytevirt
-  - IP-CIDR,10.57.220.38/24,deepin
-  - IP-CIDR,10.42.52.220/24,deepin
-  - IP-CIDR,10.41.90.87/24,deepin
-  - IP-CIDR,10.24.2.176/24,deepin
+  - IP-CIDR,10.57.220.38/24,debian
+  - IP-CIDR,10.42.52.220/24,debian
+  - IP-CIDR,10.41.90.87/24,debian
+  - IP-CIDR,10.24.2.176/24,debian
   - GEOIP,lan,DIRECT
   - IP-CIDR,69.8.136.33/24,DIRECT
-  - IP-CIDR,192.168.122.16/24,DIRECT
+  - IP-CIDR,192.168.122.0/24,DIRECT
   - GEOIP,CN,DIRECT
   - DOMAIN-SUFFIX,bytevirt.com,DIRECT
   - MATCH,bytevirt
