@@ -13,10 +13,10 @@ end
 
 # 命令加sudo
 set -l cmds \
-    rc-update rc-service rc-status emerge eselect dispatch-conf emaint \
+    rc-update rc-service rc-status eclean-kernel emerge eselect dispatch-conf emaint \
     chmod pkill mount umount arch-chroot \
     tcpdump dmesg ip iw iptables \
-        reboot poweroff
+    reboot poweroff
 
 for cmd in $cmds
     function $cmd --inherit-variable cmd

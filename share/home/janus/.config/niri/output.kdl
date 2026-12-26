@@ -5,7 +5,7 @@ output "HEADLESS-1" {
     scale 2.0
 }
 
-output "HDMI-A-1" {
+output "HDMI-A-2" {
   transform "90"
   scale 1.75
 }
