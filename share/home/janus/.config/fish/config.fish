@@ -2,9 +2,10 @@ if status is-interactive
     # Commands to run in interactive sessions can go here
     # 设置打开欢迎语
     set fish_greeting "$(date)"
-end
 
-starship init fish | source
+    # Starship 提示符（只在交互会话初始化）
+    starship init fish | source
+end
 
 # 替换ls命令
 function ls

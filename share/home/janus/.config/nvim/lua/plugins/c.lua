@@ -10,13 +10,33 @@ return {
       ensure_installed = { "clangd" }, -- 确保 clangd 已通过 mason 安装
       handlers = {
         clangd = function()
+          local clangd_bin = vim.fn.stdpath("data") .. "/mason/bin/clangd"
+          if vim.fn.executable(clangd_bin) == 0 then
+            clangd_bin = vim.fn.exepath("clangd")
+          end
           require("lspconfig").clangd.setup({
+            cmd = {
+              clangd_bin,
+              "--query-driver=/usr/bin/*", -- 盘问真实编译器(含 arm-none-eabi-gcc)拿头文件路径
+              "--background-index",
+            },
             filetypes = { "c", "cpp", "objc", "objcpp" },
-            -- 其他 clangd 特定选项...
           })
         end,
         -- 你可以为其他 LSP 服务器添加处理程序
       },
+    })
+
+    -- LSP 跳转键位（Neovim 0.11 默认只有 K/grr/gra/grn；gd 是 Vim 古董动作，认不到 LSP）
+    vim.api.nvim_create_autocmd("LspAttach", {
+      group = vim.api.nvim_create_augroup("LspKeys", {}),
+      callback = function(args)
+        local b = { buffer = args.buf, silent = true }
+        vim.keymap.set("n", "gd", vim.lsp.buf.definition, b) -- 定义
+        vim.keymap.set("n", "gD", vim.lsp.buf.declaration, b) -- 声明
+        vim.keymap.set("n", "gr", vim.lsp.buf.references, b) -- 引用
+        vim.keymap.set("n", "gi", vim.lsp.buf.implementation, b) -- 实现
+      end,
     })
 
     -- 格式化配置 (与之前相同)
@@ -24,7 +44,8 @@ return {
     vim.api.nvim_create_autocmd("BufWritePre", {
       pattern = { "*.c", "*.cpp", "*.cc", "*.cxx", "*.h", "*.hpp", "*.hxx" },
       callback = function()
-        vim.lsp.buf.format({ async = true })
+        -- 必须同步：BufWritePre 里 async 会把格式化落在保存之后，错位改 buffer 导致全红
+        vim.lsp.buf.format({ async = false, timeout_ms = 3000 })
       end,
       group = format_sync_grp,
     })
