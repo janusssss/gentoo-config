@@ -46,7 +46,6 @@ net-misc/netkit-telnetd
 net-libs/nodejs # 前端
 sys-apps/pnpm
 sys-apps/drm_info # 查看HDMI信息
-app-misc/jq # JSON处理
 
 sys-apps/amdgpu_top
 net-misc/gallery-dl # 下载ins图片
@@ -76,3 +75,4 @@ dev-embedded/picotool # skr pico工具
 media-gfx/imv  # 看看图片
 sys-devel/crossdev # 给pico2w编译用
 app-misc/evtest # 看事件
+net-dns/bind # 查dns
