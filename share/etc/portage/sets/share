@@ -108,3 +108,5 @@ app-admin/keepassxc # 同步密码使用
 app-admin/eclean-kernel # 清理旧内核
 
 app-misc/jq # JSON处理
+net-vpn/easytier # 组网工具
+media-gfx/imv  # 看看图片
