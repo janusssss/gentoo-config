@@ -1,0 +1,10 @@
+#!/sbin/openrc-run
+command=/usr/bin/easytier-core
+command_args="${EASYTIER_OPTS}"
+command_background=true
+pidfile=/run/easytier.pid
+output_log=/var/log/easytier.log
+error_log=/var/log/easytier.log
+
+rc_need="net"
+

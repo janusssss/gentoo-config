@@ -1,0 +1,4 @@
+EASYTIER_OPTS="--network-name mynet --network-secret janus \
+  --ipv4 10.126.26.6 \
+  -p tcp://225284.xyz:11010"
+
