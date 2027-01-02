@@ -31,7 +31,7 @@ dns:
 proxies:
   - name: bytevirt
     type: hysteria2
-    server: "69.8.136.33"
+    server: "023580.xyz"
     port: 443
     password: "27149"
     skip-cert-verify: true

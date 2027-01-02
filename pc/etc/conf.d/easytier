@@ -1,4 +1,14 @@
-EASYTIER_OPTS="--network-name mynet --network-secret janus \
+EASYTIER_OPTS="--network-name janus --network-secret janus \
   --ipv4 10.126.26.5 \
-  -p tcp://225284.xyz:11010"
-
+  -p udp://us01.225284.xyz:11010 \
+  -p tcp://easytier.weiai.org.cn:11010 \
+  -p tcp://183.230.36.171:11010 \
+  -p tcp://et.sumnight.top:11010 \
+  -p udp://et.basd1.de:11010 \
+  -p wss://bja-etpbc.teleseon.cn \
+  -p wss://et.w0m.top \
+  -p txt://et2.lctn.cc.cd \
+  -p txt://et.lctn.cc.cd \
+  -p udp://69.8.136.33 \
+  -p udp://[2a01:4f8:162:54d9:1c1::] \
+  -p txt://net.qicwken.top"
